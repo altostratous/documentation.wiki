@@ -17,12 +17,12 @@ Calculator app is one of the apps on iPhone. It helps you do simple calculations
 
 <img width="50" alt="image" src="https://github.com/user-attachments/assets/af9d36c5-6647-41d6-a6c8-41897ca0200f" />
 
-2. Tap on the calculator icon. You open calculator by tapping on that icon. After openning the calculator the screen would look like the following:
+2. Open calculator by tapping on its icon. After openning the calculator the screen would look like the following:
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/331a776f-c268-4a26-ba46-03202dd837ca" />
 
 3. Enter the price of the item of your interest
 4. Tap on plus sign (+). 
-5. Until you have more items to add their price, go to step 3. 
+5. Until you have more items, go to step 3. 
 6. Tap on equals sign (=). 
 7. The large number displayed on top is the total price. 
 
