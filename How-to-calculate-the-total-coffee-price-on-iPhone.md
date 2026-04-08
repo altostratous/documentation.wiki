@@ -4,7 +4,7 @@ An iPhone app (short for "application") is a specialized, interactive tool on yo
 ## Calculator App
 Calculator app is one of the apps on iPhone. It helps you do simple calculations such as addition and subtraction. 
 
-## How to calculate the total cofee price on iPhone
+## How to calculate the total coffee price on iPhone
 ### Prerequisites
 * you have unlocked your iPhone
 * you can use a numpad to enter coffee prices
