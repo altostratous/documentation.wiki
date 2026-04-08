@@ -1,5 +1,3 @@
-# How to calculate the total cofee price on iPhone
-
 ## iPhone Apps
 An iPhone app (short for "application") is a specialized, interactive tool on your phone designed to do one specific thing, similar to how you have a dedicated tool in the kitchen for a specific task. Think of your iPhone screen like a table, and the apps are the various tools laid out on it. The picture used for each app on that table is called an _icon_.
 
